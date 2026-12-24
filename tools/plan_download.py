@@ -2,8 +2,14 @@
 用目標環境（cp315 / manylinux_2_28 / x86_64）的 tag 集合做比對，
 而不是字串猜測 —— abi3 與 py3-none-any 都會被正確涵蓋。"""
 import json
+from pathlib import Path
 import os, os, re, sys, urllib.request as U
-sys.path.insert(0, "/tmp/pkgdeps")
+# 相依在專案根的 .tools/（bootstrap.sh 產生）
+_T = Path(__file__).resolve().parent
+for _b in (_T, _T.parent):
+    if (_b / ".tools" / "py").is_dir():
+        sys.path.insert(0, str(_b / ".tools" / "py"))
+        break
 from packaging.tags import cpython_tags, compatible_tags, Tag
 from packaging.utils import parse_wheel_filename, canonicalize_name
 

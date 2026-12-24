@@ -10,7 +10,13 @@ URL 與 MD5 向 PyPI 的 JSON API 查 —— 一個套件一次呼叫，一次�
 目錄名用 PEP 503 正規化（原 repo 缺這步，導致 SQLAlchemy 之類的大寫套件 pip 404）。
 """
 import json, os, re, sys, urllib.request as U
-sys.path.insert(0, "/tmp/pkgdeps")
+from pathlib import Path
+# 相依在專案根的 .tools/（bootstrap.sh 產生）
+_T = Path(__file__).resolve().parent
+for _b in (_T, _T.parent):
+    if (_b / ".tools" / "py").is_dir():
+        sys.path.insert(0, str(_b / ".tools" / "py"))
+        break
 from packaging.tags import cpython_tags, compatible_tags
 from packaging.utils import parse_wheel_filename
 

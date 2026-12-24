@@ -2,7 +2,7 @@
 用目標環境（cp315 / manylinux_2_28 / x86_64）的 tag 集合做比對，
 而不是字串猜測 —— abi3 與 py3-none-any 都會被正確涵蓋。"""
 import json, os, re, sys, urllib.request as U
-sys.path.insert(0, "/tmp/pkgdeps")
+sys.path.insert(0, "../.tools/py")  # 已淘汰：見 README
 from packaging.tags import cpython_tags, compatible_tags, Tag
 from packaging.utils import parse_wheel_filename, canonicalize_name
 

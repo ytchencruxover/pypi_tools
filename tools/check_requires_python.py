@@ -1,8 +1,28 @@
-"""掃 lock 裡每個 wheel 的 Requires-Python，找出排除 3.15 的。
-讀本機索引的檔案本身（wheel 的 METADATA），不靠 PyPI 的 JSON 欄位 ——
-presidio-analyzer 正是兩者不一致才漏掉的。"""
+"""掃 lock 裡每個 wheel 的 Requires-Python，找出排除目標版本的套件。
+
+與 solve.py 內建的 postcheck 是**兩階段，不是重複**：
+
+    solve.py 的 postcheck   讀 PyPI JSON 的 requires-python 欄位   解析階段用
+    本工具                  讀 wheel 本體的 METADATA              下載完成後用
+
+實測兩者會不一致 —— PyPI 的 JSON 欄位與 wheel 內的宣告可能不同步，
+所以解析時用前者快速擋掉大部分，檔案到手後再用後者做最終確認。
+刪掉任何一個都會留下漏洞。
+
+用法: check_requires_python.py [索引目錄] [lock檔]
+      或設 PYPI_INDEX / PYPI_LOCK 環境變數
+
+實例：presidio-analyzer 在 PyPI JSON 宣告 <3.14，uv 仍把它選進 3.15 的 lock，
+是離線安裝失敗才發現的。
+"""
 import os, re, sys, zipfile, tarfile
-sys.path.insert(0, "/tmp/pkgdeps")
+from pathlib import Path
+# 相依在專案根的 .tools/（bootstrap.sh 產生）
+_T = Path(__file__).resolve().parent
+for _b in (_T, _T.parent):
+    if (_b / ".tools" / "py").is_dir():
+        sys.path.insert(0, str(_b / ".tools" / "py"))
+        break
 from packaging.specifiers import SpecifierSet
 from packaging.version import Version
 

@@ -21,6 +21,50 @@ tools/verify.py 315 --index <索引> --lock lock_myset_315.txt   # 6. 離線安�
 
 ---
 
+## 哪些步驟是必要的
+
+完整流程有 8 步，但**最小可行路徑只有 5 步**：
+
+```bash
+tools/pkgset.py init myset --from <清單>          # 1  建套件組
+tools/solve.py 315 --set myset --fix              # 2  解析（含解後驗證）
+# 3+4  下載（download.txt + 平行下載，或直接 pip download）
+tools/make_index.py <索引>                        # 5  產生 index.html
+tools/verify.py 315 --index <索引> --lock <lock>  # 6  安裝與 import 驗證
+```
+
+### 可選步驟與跳過的代價
+
+| 步驟 | 可跳過的情況 | 代價 |
+|---|---|---|
+| 1 建套件組 | 已有 lock，只想重新下載 | 失去意圖追溯，重解時會漂移 |
+| 2 解析 | 已有 lock | — |
+| 3 產生 `download.txt` | 套件少，直接 `pip download -r lock.txt` | 失去 MD5 驗證與平行下載 |
+| **5 產生 `index.html`** | **只用 nginx + `autoindex on`** | **`file://` 完全不能用**（實測） |
+| 7 打包 zip | 直接 `rsync` 整個目錄 | — |
+| 8 部署驗證 | 信任步驟 6 | 沒驗到 nginx 的路徑與 port 設定 |
+
+**步驟 6 不建議跳過。** 它是唯一能抓到「宣告相容但執行時壞掉」的關卡 ——
+`pip check` 乾淨只代表版本範圍互相滿足。
+
+### 看起來重複但不能省的
+
+| | 差別 |
+|---|---|
+| `solve.py` 的 postcheck<br>vs `check_requires_python.py` | **兩階段**：前者讀 PyPI JSON 的欄位（解析時），後者讀 wheel 本體的 METADATA（下載後）。實測兩者會不一致 |
+| `make_index.py`<br>vs `merge_index.py` | 全量重建 vs 增量併入。15 GB 的索引不該為了加幾個檔整個重排 |
+
+### 舊窗口管線現在是可選的
+
+`make_constraints.py` / `static_solve.py` / `minimize_exceptions.py`
+只在要套用**專案特有的排除表與政策例外**時才需要（它們內含硬編的
+`EXCLUDE_WINDOWS`、`POLICY_EXCEPTIONS`、`PIN_EXACT` 表）。
+
+一般情況 `solve.py --set` 會對缺窗口的套件自動向 PyPI 取最新三版，
+不需要這三支。
+
+---
+
 ## 需要的檔案
 
 ### 必要：套件清單（你要提供的唯一輸入）

@@ -124,7 +124,7 @@ uv 回報成功、`pip install` 才失敗。實測兩度踩到
 
 ---
 
-## 步驟 3　產生下載清單
+## 步驟 3　產生下載清單〔可選〕
 
 ```bash
 python3 gen_download_txt.py <既有索引目錄> /output/simple ./
@@ -180,7 +180,7 @@ docker run --rm -v "<目標>:/t" alpine sh -c "chown -R $(id -u):$(id -g) /t"
 
 ---
 
-## 步驟 5　產生索引
+## 步驟 5　產生索引〔走 file:// 時必要〕
 
 ```bash
 # 全量重建
@@ -211,7 +211,7 @@ docker run --rm -v "<暫存>:/stage" -v "<目標>/simple:/simple" \
 
 ---
 
-## 步驟 6　離線安裝與 import 驗證
+## 步驟 6　離線安裝與 import 驗證〔不建議跳過〕
 
 ```bash
 python3 verify.py <313|314|315> \
@@ -268,7 +268,7 @@ import 失敗 ≤ 已知清單
 
 ---
 
-## 步驟 7　打包 zip
+## 步驟 7　打包 zip〔可選〕
 
 ```bash
 cd <目標> && zip -0 -qr pypi_modules.zip simple/
@@ -293,7 +293,7 @@ URL 會變成 `/<套件>/` 而不是 `/simple/<套件>/`，pip 找不到。
 
 ---
 
-## 步驟 8　部署驗證（可選但建議）
+## 步驟 8　部署驗證〔可選〕
 
 ```bash
 # 解開 + 起 nginx
