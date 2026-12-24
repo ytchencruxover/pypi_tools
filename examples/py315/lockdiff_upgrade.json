@@ -1,0 +1,121 @@
+{
+ "a": {
+  "file": "/path/to/workspace/pypi_est/pypi-server/bundle/py315/requirements.lock.txt",
+  "label": "v1 現行",
+  "count": 557
+ },
+ "b": {
+  "file": "/path/to/workspace/pypi_est/work/lock_kgi-315-v2b_315.txt",
+  "label": "v2b 保守升級",
+  "count": 542
+ },
+ "added": {
+  "kernels": "0.19.3"
+ },
+ "removed": {
+  "apyori": {
+   "version": "1.1.2",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "docopt": {
+   "version": "0.6.2",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "fake-agent": {
+   "version": "0.1.4",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "hanziconv": {
+   "version": "0.3.2",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "jieba": {
+   "version": "0.42.1",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "liac-arff": {
+   "version": "2.5.0",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "lime": {
+   "version": "0.2.0.1",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "minisom": {
+   "version": "2.3.6",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "openai-whisper": {
+   "version": "20250625",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "pandasql": {
+   "version": "0.7.3",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "promise": {
+   "version": "2.3",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "pydotplus": {
+   "version": "2.0.2",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "snownlp": {
+   "version": "0.12.3",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "statistics": {
+   "version": "1.0.3.5",
+   "reason": "該版本不可用，可用的最新是 3.4.0b3"
+  },
+  "subprocess32": {
+   "version": "3.5.4",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  },
+  "unicodecsv": {
+   "version": "0.14.1",
+   "reason": "只發 sdist（--no-build 解不出來，需另外補回）"
+  }
+ },
+ "upgraded": {
+  "pandas": {
+   "from": "3.1.1",
+   "to": "3.1.2"
+  },
+  "transformers": {
+   "from": "5.22.1",
+   "to": "5.27.1"
+  }
+ },
+ "downgraded": {},
+ "unchanged_count": 539,
+ "index": {
+  "path": "/path/to/workspace/KGI_pypi_modules/simple",
+  "need_download": [
+   "kernels==0.19.3"
+  ],
+  "possibly_orphan": [
+   "apyori/apyori-1.1.2.tar.gz",
+   "docopt/docopt-0.6.2.tar.gz",
+   "fake-agent/fake-agent-0.1.4.tar.gz",
+   "hanziconv/hanziconv-0.3.2.tar.gz",
+   "jieba/jieba-0.42.1.tar.gz",
+   "liac-arff/liac-arff-2.5.0.tar.gz",
+   "lime/lime-0.2.0.1.tar.gz",
+   "minisom/minisom-2.3.6.tar.gz",
+   "openai-whisper/openai_whisper-20250625.tar.gz",
+   "pandas/pandas-3.1.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "pandas/pandas-3.1.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "pandas/pandas-3.1.1-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "pandasql/pandasql-0.7.3.tar.gz",
+   "promise/promise-2.3.tar.gz",
+   "pydotplus/pydotplus-2.0.2.tar.gz",
+   "snownlp/snownlp-0.12.3.tar.gz",
+   "statistics/statistics-1.0.3.5.tar.gz",
+   "subprocess32/subprocess32-3.5.4.tar.gz",
+   "transformers/transformers-5.22.1-py3-none-any.whl",
+   "unicodecsv/unicodecsv-0.14.1.tar.gz"
+  ]
+ }
+}

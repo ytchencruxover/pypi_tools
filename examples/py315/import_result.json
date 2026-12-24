@@ -1,0 +1,2937 @@
+{
+ "python": "3.15.2",
+ "installed_dists": 557,
+ "modules_tested": 572,
+ "import_ok": 571,
+ "import_failed": 1,
+ "no_top_level_module": 15,
+ "ok": [
+  {
+   "dist": "absl-py",
+   "version": "2.5.1",
+   "module": "absl"
+  },
+  {
+   "dist": "accelerate",
+   "version": "1.15.0",
+   "module": "accelerate"
+  },
+  {
+   "dist": "adal",
+   "version": "1.2.7",
+   "module": "adal"
+  },
+  {
+   "dist": "aiohappyeyeballs",
+   "version": "2.7.1",
+   "module": "aiohappyeyeballs"
+  },
+  {
+   "dist": "aiohttp",
+   "version": "3.14.5",
+   "module": "aiohttp"
+  },
+  {
+   "dist": "aiosignal",
+   "version": "1.4.0",
+   "module": "aiosignal"
+  },
+  {
+   "dist": "alabaster",
+   "version": "1.0.0",
+   "module": "alabaster"
+  },
+  {
+   "dist": "alembic",
+   "version": "1.20.1",
+   "module": "alembic"
+  },
+  {
+   "dist": "altair",
+   "version": "6.3.0",
+   "module": "altair"
+  },
+  {
+   "dist": "altgraph",
+   "version": "0.17.5",
+   "module": "altgraph"
+  },
+  {
+   "dist": "annotated-doc",
+   "version": "0.0.7",
+   "module": "annotated_doc"
+  },
+  {
+   "dist": "annotated-types",
+   "version": "0.8.0",
+   "module": "annotated_types"
+  },
+  {
+   "dist": "antlr4-python3-runtime",
+   "version": "4.13.2",
+   "module": "antlr4"
+  },
+  {
+   "dist": "anyio",
+   "version": "4.16.0",
+   "module": "anyio"
+  },
+  {
+   "dist": "apyori",
+   "version": "1.1.2",
+   "module": "apyori"
+  },
+  {
+   "dist": "argon2-cffi",
+   "version": "25.1.0",
+   "module": "argon2"
+  },
+  {
+   "dist": "arrow",
+   "version": "1.4.0",
+   "module": "arrow"
+  },
+  {
+   "dist": "asn1crypto",
+   "version": "1.5.1",
+   "module": "asn1crypto"
+  },
+  {
+   "dist": "asteroid-filterbanks",
+   "version": "0.4.0",
+   "module": "asteroid_filterbanks"
+  },
+  {
+   "dist": "astor",
+   "version": "0.8.1",
+   "module": "astor"
+  },
+  {
+   "dist": "astroid",
+   "version": "4.0.4",
+   "module": "astroid"
+  },
+  {
+   "dist": "asttokens",
+   "version": "3.0.2",
+   "module": "asttokens"
+  },
+  {
+   "dist": "astunparse",
+   "version": "1.6.3",
+   "module": "astunparse"
+  },
+  {
+   "dist": "async-generator",
+   "version": "1.10",
+   "module": "async_generator"
+  },
+  {
+   "dist": "async-lru",
+   "version": "2.4.0",
+   "module": "async_lru"
+  },
+  {
+   "dist": "async-timeout",
+   "version": "5.0.1",
+   "module": "async_timeout"
+  },
+  {
+   "dist": "asyncssh",
+   "version": "2.24.1",
+   "module": "asyncssh"
+  },
+  {
+   "dist": "atomicwrites",
+   "version": "1.4.0",
+   "module": "atomicwrites"
+  },
+  {
+   "dist": "attrs",
+   "version": "26.1.0",
+   "module": "attr"
+  },
+  {
+   "dist": "attrs",
+   "version": "26.1.0",
+   "module": "attrs"
+  },
+  {
+   "dist": "audioop-lts",
+   "version": "0.2.2",
+   "module": "audioop"
+  },
+  {
+   "dist": "audioread",
+   "version": "3.1.0",
+   "module": "audioread"
+  },
+  {
+   "dist": "autopep8",
+   "version": "2.0.4",
+   "module": "autopep8"
+  },
+  {
+   "dist": "av",
+   "version": "19.0.2",
+   "module": "av"
+  },
+  {
+   "dist": "babel",
+   "version": "2.18.0",
+   "module": "babel"
+  },
+  {
+   "dist": "backcall",
+   "version": "0.2.0",
+   "module": "backcall"
+  },
+  {
+   "dist": "backports.os",
+   "version": "0.1.1",
+   "module": "backports"
+  },
+  {
+   "dist": "backports.tarfile",
+   "version": "1.2.0",
+   "module": "backports"
+  },
+  {
+   "dist": "bcrypt",
+   "version": "5.1.0",
+   "module": "bcrypt"
+  },
+  {
+   "dist": "beautifulsoup4",
+   "version": "4.15.0",
+   "module": "bs4"
+  },
+  {
+   "dist": "binaryornot",
+   "version": "0.6.0",
+   "module": "binaryornot"
+  },
+  {
+   "dist": "black",
+   "version": "26.10.1",
+   "module": "black"
+  },
+  {
+   "dist": "black",
+   "version": "26.10.1",
+   "module": "blackd"
+  },
+  {
+   "dist": "black",
+   "version": "26.10.1",
+   "module": "blib2to3"
+  },
+  {
+   "dist": "bleach",
+   "version": "6.4.0",
+   "module": "bleach"
+  },
+  {
+   "dist": "blinker",
+   "version": "1.9.0",
+   "module": "blinker"
+  },
+  {
+   "dist": "blis",
+   "version": "1.3.4",
+   "module": "blis"
+  },
+  {
+   "dist": "bokeh",
+   "version": "3.10.2",
+   "module": "bokeh"
+  },
+  {
+   "dist": "bokeh",
+   "version": "3.10.2",
+   "module": "typings"
+  },
+  {
+   "dist": "bottleneck",
+   "version": "1.6.1",
+   "module": "bottleneck"
+  },
+  {
+   "dist": "branca",
+   "version": "0.8.2",
+   "module": "branca"
+  },
+  {
+   "dist": "brotli",
+   "version": "1.2.1",
+   "module": "brotli"
+  },
+  {
+   "dist": "cached-property",
+   "version": "2.0.1",
+   "module": "cached_property"
+  },
+  {
+   "dist": "cachetools",
+   "version": "7.3.0",
+   "module": "cachetools"
+  },
+  {
+   "dist": "catalogue",
+   "version": "2.0.10",
+   "module": "catalogue"
+  },
+  {
+   "dist": "cattrs",
+   "version": "26.2.1",
+   "module": "cattr"
+  },
+  {
+   "dist": "cattrs",
+   "version": "26.2.1",
+   "module": "cattrs"
+  },
+  {
+   "dist": "causal-learn",
+   "version": "0.1.4.8",
+   "module": "causallearn"
+  },
+  {
+   "dist": "certifi",
+   "version": "2026.10.23",
+   "module": "certifi"
+  },
+  {
+   "dist": "cffi",
+   "version": "2.1.1",
+   "module": "cffi"
+  },
+  {
+   "dist": "chardet",
+   "version": "7.7.0",
+   "module": "chardet"
+  },
+  {
+   "dist": "charset-normalizer",
+   "version": "3.5.2",
+   "module": "charset_normalizer"
+  },
+  {
+   "dist": "clarabel",
+   "version": "0.11.1",
+   "module": "clarabel"
+  },
+  {
+   "dist": "click",
+   "version": "8.5.0",
+   "module": "click"
+  },
+  {
+   "dist": "cloudpathlib",
+   "version": "0.26.0",
+   "module": "cloudpathlib"
+  },
+  {
+   "dist": "cloudpickle",
+   "version": "3.1.2",
+   "module": "cloudpickle"
+  },
+  {
+   "dist": "colorama",
+   "version": "0.4.6",
+   "module": "colorama"
+  },
+  {
+   "dist": "coloredlogs",
+   "version": "15.0.1",
+   "module": "coloredlogs"
+  },
+  {
+   "dist": "colorlog",
+   "version": "6.12.0",
+   "module": "colorlog"
+  },
+  {
+   "dist": "comm",
+   "version": "0.2.3",
+   "module": "comm"
+  },
+  {
+   "dist": "conda-pack",
+   "version": "0.9.2",
+   "module": "conda_pack"
+  },
+  {
+   "dist": "confection",
+   "version": "1.3.4",
+   "module": "confection"
+  },
+  {
+   "dist": "configobj",
+   "version": "5.0.9",
+   "module": "configobj"
+  },
+  {
+   "dist": "configobj",
+   "version": "5.0.9",
+   "module": "validate"
+  },
+  {
+   "dist": "configparser",
+   "version": "7.3.0",
+   "module": "backports"
+  },
+  {
+   "dist": "contourpy",
+   "version": "1.4.0",
+   "module": "contourpy"
+  },
+  {
+   "dist": "cookiecutter",
+   "version": "2.7.1",
+   "module": "cookiecutter"
+  },
+  {
+   "dist": "cryptography",
+   "version": "50.0.2",
+   "module": "cryptography"
+  },
+  {
+   "dist": "ctranslate2",
+   "version": "4.8.5",
+   "module": "ctranslate2"
+  },
+  {
+   "dist": "cwevals",
+   "version": "0.0.1b1",
+   "module": "coreweave_evaluations"
+  },
+  {
+   "dist": "cycler",
+   "version": "0.12.1",
+   "module": "cycler"
+  },
+  {
+   "dist": "cymem",
+   "version": "2.0.16",
+   "module": "cymem"
+  },
+  {
+   "dist": "cython",
+   "version": "3.3.2",
+   "module": "Cython"
+  },
+  {
+   "dist": "cython",
+   "version": "3.3.2",
+   "module": "cython"
+  },
+  {
+   "dist": "cython",
+   "version": "3.3.2",
+   "module": "pyximport"
+  },
+  {
+   "dist": "cytoolz",
+   "version": "1.2.0",
+   "module": "cytoolz"
+  },
+  {
+   "dist": "dask",
+   "version": "2026.8.0",
+   "module": "dask"
+  },
+  {
+   "dist": "debugpy",
+   "version": "1.8.22",
+   "module": "debugpy"
+  },
+  {
+   "dist": "decorator",
+   "version": "5.3.1",
+   "module": "decorator"
+  },
+  {
+   "dist": "defusedxml",
+   "version": "0.7.1",
+   "module": "defusedxml"
+  },
+  {
+   "dist": "deprecated",
+   "version": "3.0.1",
+   "module": "deprecated"
+  },
+  {
+   "dist": "diff-match-patch",
+   "version": "20241021",
+   "module": "diff_match_patch"
+  },
+  {
+   "dist": "dill",
+   "version": "0.4.1",
+   "module": "dill"
+  },
+  {
+   "dist": "distributed",
+   "version": "2026.8.0",
+   "module": "distributed"
+  },
+  {
+   "dist": "distro",
+   "version": "1.9.0",
+   "module": "distro"
+  },
+  {
+   "dist": "dnspython",
+   "version": "2.9.2",
+   "module": "dns"
+  },
+  {
+   "dist": "docker-pycreds",
+   "version": "0.4.0",
+   "module": "dockerpycreds"
+  },
+  {
+   "dist": "docopt",
+   "version": "0.6.2",
+   "module": "docopt"
+  },
+  {
+   "dist": "docstring-to-markdown",
+   "version": "0.17",
+   "module": "docstring_to_markdown"
+  },
+  {
+   "dist": "docutils",
+   "version": "0.23",
+   "module": "docutils"
+  },
+  {
+   "dist": "dowhy",
+   "version": "0.8",
+   "module": "dowhy"
+  },
+  {
+   "dist": "einops",
+   "version": "0.8.2",
+   "module": "einops"
+  },
+  {
+   "dist": "email-validator",
+   "version": "2.3.0",
+   "module": "email_validator"
+  },
+  {
+   "dist": "entrypoints",
+   "version": "0.4.2",
+   "module": "entrypoints"
+  },
+  {
+   "dist": "et-xmlfile",
+   "version": "2.0.0",
+   "module": "et_xmlfile"
+  },
+  {
+   "dist": "exceptiongroup",
+   "version": "1.3.1",
+   "module": "exceptiongroup"
+  },
+  {
+   "dist": "executing",
+   "version": "2.3.0",
+   "module": "executing"
+  },
+  {
+   "dist": "fake-agent",
+   "version": "0.1.4",
+   "module": "FakeAgent"
+  },
+  {
+   "dist": "fake-agent",
+   "version": "0.1.4",
+   "module": "scrapers"
+  },
+  {
+   "dist": "fastapi",
+   "version": "0.162.0",
+   "module": "fastapi"
+  },
+  {
+   "dist": "fastapi-cli",
+   "version": "0.0.32",
+   "module": "fastapi_cli"
+  },
+  {
+   "dist": "fastjsonschema",
+   "version": "2.22.3",
+   "module": "fastjsonschema"
+  },
+  {
+   "dist": "filelock",
+   "version": "4.2.9",
+   "module": "filelock"
+  },
+  {
+   "dist": "flake8",
+   "version": "7.1.2",
+   "module": "flake8"
+  },
+  {
+   "dist": "flask",
+   "version": "3.1.3",
+   "module": "flask"
+  },
+  {
+   "dist": "flask-cors",
+   "version": "6.0.5",
+   "module": "flask_cors"
+  },
+  {
+   "dist": "flatbuffers",
+   "version": "25.12.19",
+   "module": "flatbuffers"
+  },
+  {
+   "dist": "folium",
+   "version": "0.20.0",
+   "module": "folium"
+  },
+  {
+   "dist": "fonttools",
+   "version": "4.68.0",
+   "module": "fontTools"
+  },
+  {
+   "dist": "formulaic",
+   "version": "1.2.2",
+   "module": "formulaic"
+  },
+  {
+   "dist": "fqdn",
+   "version": "1.6.0",
+   "module": "fqdn"
+  },
+  {
+   "dist": "frozenlist",
+   "version": "1.8.0",
+   "module": "frozenlist"
+  },
+  {
+   "dist": "fsspec",
+   "version": "2026.9.0",
+   "module": "fsspec"
+  },
+  {
+   "dist": "fuzzywuzzy",
+   "version": "0.18.0",
+   "module": "fuzzywuzzy"
+  },
+  {
+   "dist": "gast",
+   "version": "0.7.0",
+   "module": "gast"
+  },
+  {
+   "dist": "geographiclib",
+   "version": "2.1",
+   "module": "geographiclib"
+  },
+  {
+   "dist": "geopy",
+   "version": "2.5.0",
+   "module": "geopy"
+  },
+  {
+   "dist": "gitdb",
+   "version": "4.0.12",
+   "module": "gitdb"
+  },
+  {
+   "dist": "gitpython",
+   "version": "3.2.1",
+   "module": "git"
+  },
+  {
+   "dist": "google-pasta",
+   "version": "0.2.0",
+   "module": "pasta"
+  },
+  {
+   "dist": "googleapis-common-protos",
+   "version": "1.76.0",
+   "module": "google"
+  },
+  {
+   "dist": "graphviz",
+   "version": "0.21",
+   "module": "graphviz"
+  },
+  {
+   "dist": "greenlet",
+   "version": "3.5.6",
+   "module": "greenlet"
+  },
+  {
+   "dist": "grpcio",
+   "version": "1.85.1",
+   "module": "grpc"
+  },
+  {
+   "dist": "h11",
+   "version": "0.16.0",
+   "module": "h11"
+  },
+  {
+   "dist": "h2",
+   "version": "4.4.1",
+   "module": "h2"
+  },
+  {
+   "dist": "hanziconv",
+   "version": "0.3.2",
+   "module": "hanziconv"
+  },
+  {
+   "dist": "heapdict",
+   "version": "1.0.1",
+   "module": "heapdict"
+  },
+  {
+   "dist": "hf-xet",
+   "version": "1.8.0",
+   "module": "hf_xet"
+  },
+  {
+   "dist": "hpack",
+   "version": "4.2.0",
+   "module": "hpack"
+  },
+  {
+   "dist": "httpcore",
+   "version": "1.0.9",
+   "module": "httpcore"
+  },
+  {
+   "dist": "httpcore2",
+   "version": "2.18.1",
+   "module": "httpcore2"
+  },
+  {
+   "dist": "httptools",
+   "version": "0.9.0",
+   "module": "httptools"
+  },
+  {
+   "dist": "httpx",
+   "version": "0.28.1",
+   "module": "httpx"
+  },
+  {
+   "dist": "httpx2",
+   "version": "2.18.1",
+   "module": "httpx2"
+  },
+  {
+   "dist": "huggingface-hub",
+   "version": "2.4.0",
+   "module": "huggingface_hub"
+  },
+  {
+   "dist": "humanfriendly",
+   "version": "10.0",
+   "module": "humanfriendly"
+  },
+  {
+   "dist": "hyperframe",
+   "version": "6.1.0",
+   "module": "hyperframe"
+  },
+  {
+   "dist": "hyperpyyaml",
+   "version": "1.2.3",
+   "module": "hyperpyyaml"
+  },
+  {
+   "dist": "idna",
+   "version": "3.20",
+   "module": "idna"
+  },
+  {
+   "dist": "imageio",
+   "version": "2.38.1",
+   "module": "imageio"
+  },
+  {
+   "dist": "imagesize",
+   "version": "2.0.1",
+   "module": "imagesize"
+  },
+  {
+   "dist": "imbalanced-learn",
+   "version": "0.14.2",
+   "module": "imblearn"
+  },
+  {
+   "dist": "importlib-metadata",
+   "version": "10.1.0",
+   "module": "importlib_metadata"
+  },
+  {
+   "dist": "importlib-resources",
+   "version": "7.1.0",
+   "module": "importlib_resources"
+  },
+  {
+   "dist": "inflection",
+   "version": "0.5.1",
+   "module": "inflection"
+  },
+  {
+   "dist": "iniconfig",
+   "version": "2.3.1",
+   "module": "iniconfig"
+  },
+  {
+   "dist": "interface-meta",
+   "version": "2.0.1",
+   "module": "interface_meta"
+  },
+  {
+   "dist": "intervaltree",
+   "version": "3.2.1",
+   "module": "intervaltree"
+  },
+  {
+   "dist": "ipykernel",
+   "version": "6.31.0",
+   "module": "ipykernel"
+  },
+  {
+   "dist": "ipykernel",
+   "version": "6.31.0",
+   "module": "ipykernel_launcher"
+  },
+  {
+   "dist": "ipython",
+   "version": "9.18.1",
+   "module": "IPython"
+  },
+  {
+   "dist": "ipython-genutils",
+   "version": "0.2.0",
+   "module": "ipython_genutils"
+  },
+  {
+   "dist": "ipython-pygments-lexers",
+   "version": "1.2.0",
+   "module": "ipython_pygments_lexers"
+  },
+  {
+   "dist": "ipywidgets",
+   "version": "8.1.9",
+   "module": "ipywidgets"
+  },
+  {
+   "dist": "isoduration",
+   "version": "20.11.0",
+   "module": "isoduration"
+  },
+  {
+   "dist": "isort",
+   "version": "9.0.2",
+   "module": "isort"
+  },
+  {
+   "dist": "itsdangerous",
+   "version": "2.2.0",
+   "module": "itsdangerous"
+  },
+  {
+   "dist": "jaraco.classes",
+   "version": "3.4.0",
+   "module": "jaraco"
+  },
+  {
+   "dist": "jaraco.context",
+   "version": "6.1.2",
+   "module": "jaraco"
+  },
+  {
+   "dist": "jaraco.functools",
+   "version": "4.6.0",
+   "module": "jaraco"
+  },
+  {
+   "dist": "jdcal",
+   "version": "1.4.1",
+   "module": "jdcal"
+  },
+  {
+   "dist": "jedi",
+   "version": "0.20.1",
+   "module": "jedi"
+  },
+  {
+   "dist": "jeepney",
+   "version": "0.9.0",
+   "module": "jeepney"
+  },
+  {
+   "dist": "jellyfish",
+   "version": "1.3.0",
+   "module": "jellyfish"
+  },
+  {
+   "dist": "jieba",
+   "version": "0.42.1",
+   "module": "jieba"
+  },
+  {
+   "dist": "jinja2",
+   "version": "3.1.6",
+   "module": "jinja2"
+  },
+  {
+   "dist": "joblib",
+   "version": "1.6.0",
+   "module": "joblib"
+  },
+  {
+   "dist": "json5",
+   "version": "0.17.3",
+   "module": "json5"
+  },
+  {
+   "dist": "jsonpointer",
+   "version": "3.9",
+   "module": "jsonpointer"
+  },
+  {
+   "dist": "jsonschema",
+   "version": "4.26.0",
+   "module": "jsonschema"
+  },
+  {
+   "dist": "jsonschema-specifications",
+   "version": "2025.9.1",
+   "module": "jsonschema_specifications"
+  },
+  {
+   "dist": "julius",
+   "version": "0.2.8",
+   "module": "julius"
+  },
+  {
+   "dist": "jupyter-builder",
+   "version": "1.3.1",
+   "module": "jupyter_builder"
+  },
+  {
+   "dist": "jupyter-client",
+   "version": "8.10.0",
+   "module": "jupyter_client"
+  },
+  {
+   "dist": "jupyter-console",
+   "version": "6.6.3",
+   "module": "jupyter_console"
+  },
+  {
+   "dist": "jupyter-core",
+   "version": "5.9.1",
+   "module": "jupyter"
+  },
+  {
+   "dist": "jupyter-core",
+   "version": "5.9.1",
+   "module": "jupyter_core"
+  },
+  {
+   "dist": "jupyter-events",
+   "version": "0.12.1",
+   "module": "jupyter_events"
+  },
+  {
+   "dist": "jupyter-lsp",
+   "version": "2.3.1",
+   "module": "jupyter_lsp"
+  },
+  {
+   "dist": "jupyter-server",
+   "version": "2.21.1",
+   "module": "jupyter_server"
+  },
+  {
+   "dist": "jupyter-server-terminals",
+   "version": "0.5.4",
+   "module": "jupyter_server_terminals"
+  },
+  {
+   "dist": "jupyterlab",
+   "version": "4.6.5",
+   "module": "jupyterlab"
+  },
+  {
+   "dist": "jupyterlab-pygments",
+   "version": "0.3.0",
+   "module": "jupyterlab_pygments"
+  },
+  {
+   "dist": "jupyterlab-server",
+   "version": "2.28.1",
+   "module": "jupyterlab_server"
+  },
+  {
+   "dist": "jupyterlab-widgets",
+   "version": "3.0.17",
+   "module": "jupyterlab_widgets"
+  },
+  {
+   "dist": "keras-preprocessing",
+   "version": "1.1.2",
+   "module": "keras_preprocessing"
+  },
+  {
+   "dist": "keyring",
+   "version": "25.7.0",
+   "module": "keyring"
+  },
+  {
+   "dist": "kiwisolver",
+   "version": "1.5.1",
+   "module": "kiwisolver"
+  },
+  {
+   "dist": "lark",
+   "version": "1.3.1",
+   "module": "lark"
+  },
+  {
+   "dist": "lazy-loader",
+   "version": "0.6",
+   "module": "lazy_loader"
+  },
+  {
+   "dist": "lazy-object-proxy",
+   "version": "1.13.0",
+   "module": "lazy_object_proxy"
+  },
+  {
+   "dist": "liac-arff",
+   "version": "2.5.0",
+   "module": "arff"
+  },
+  {
+   "dist": "libclang",
+   "version": "18.1.1",
+   "module": "clang"
+  },
+  {
+   "dist": "librosa",
+   "version": "1.0.0",
+   "module": "librosa"
+  },
+  {
+   "dist": "lightgbm",
+   "version": "4.7.0",
+   "module": "lightgbm"
+  },
+  {
+   "dist": "lightning",
+   "version": "2.6.6",
+   "module": "lightning"
+  },
+  {
+   "dist": "lightning-utilities",
+   "version": "0.15.3",
+   "module": "lightning_utilities"
+  },
+  {
+   "dist": "lime",
+   "version": "0.2.0.1",
+   "module": "benchmark"
+  },
+  {
+   "dist": "lime",
+   "version": "0.2.0.1",
+   "module": "lime"
+  },
+  {
+   "dist": "llvmlite",
+   "version": "0.50.0",
+   "module": "llvmlite"
+  },
+  {
+   "dist": "locket",
+   "version": "1.0.0",
+   "module": "locket"
+  },
+  {
+   "dist": "lsprotocol",
+   "version": "2025.0.0",
+   "module": "lsprotocol"
+  },
+  {
+   "dist": "lxml",
+   "version": "6.1.3",
+   "module": "lxml"
+  },
+  {
+   "dist": "mako",
+   "version": "1.4.3",
+   "module": "mako"
+  },
+  {
+   "dist": "markdown",
+   "version": "3.11.3",
+   "module": "markdown"
+  },
+  {
+   "dist": "markdown-it-py",
+   "version": "4.2.0",
+   "module": "markdown_it"
+  },
+  {
+   "dist": "markupsafe",
+   "version": "3.0.4",
+   "module": "markupsafe"
+  },
+  {
+   "dist": "matplotlib",
+   "version": "3.11.2",
+   "module": "matplotlib"
+  },
+  {
+   "dist": "matplotlib",
+   "version": "3.11.2",
+   "module": "mpl_toolkits"
+  },
+  {
+   "dist": "matplotlib",
+   "version": "3.11.2",
+   "module": "pylab"
+  },
+  {
+   "dist": "matplotlib-inline",
+   "version": "0.2.2",
+   "module": "matplotlib_inline"
+  },
+  {
+   "dist": "mccabe",
+   "version": "0.7.0",
+   "module": "mccabe"
+  },
+  {
+   "dist": "mdurl",
+   "version": "0.1.2",
+   "module": "mdurl"
+  },
+  {
+   "dist": "metric-learn",
+   "version": "0.7.0",
+   "module": "metric_learn"
+  },
+  {
+   "dist": "minisom",
+   "version": "2.3.6",
+   "module": "minisom"
+  },
+  {
+   "dist": "mistune",
+   "version": "3.4.0",
+   "module": "mistune"
+  },
+  {
+   "dist": "ml-dtypes",
+   "version": "0.6.0",
+   "module": "ml_dtypes"
+  },
+  {
+   "dist": "mlxtend",
+   "version": "0.25.0",
+   "module": "mlxtend"
+  },
+  {
+   "dist": "momentchi2",
+   "version": "0.1.8",
+   "module": "momentchi2"
+  },
+  {
+   "dist": "more-itertools",
+   "version": "11.2.1",
+   "module": "more_itertools"
+  },
+  {
+   "dist": "mpmath",
+   "version": "1.3.0",
+   "module": "mpmath"
+  },
+  {
+   "dist": "msgpack",
+   "version": "1.2.4",
+   "module": "msgpack"
+  },
+  {
+   "dist": "mtkresearch",
+   "version": "0.3.2",
+   "module": "mtkresearch"
+  },
+  {
+   "dist": "multidict",
+   "version": "7.2.1",
+   "module": "multidict"
+  },
+  {
+   "dist": "multimethod",
+   "version": "2.1",
+   "module": "multimethod"
+  },
+  {
+   "dist": "multipledispatch",
+   "version": "1.0.0",
+   "module": "multipledispatch"
+  },
+  {
+   "dist": "murmurhash",
+   "version": "1.0.16",
+   "module": "murmurhash"
+  },
+  {
+   "dist": "mypy-extensions",
+   "version": "1.2.0",
+   "module": "mypy_extensions"
+  },
+  {
+   "dist": "namex",
+   "version": "0.1.0",
+   "module": "namex"
+  },
+  {
+   "dist": "narwhals",
+   "version": "2.28.0",
+   "module": "narwhals"
+  },
+  {
+   "dist": "nbclient",
+   "version": "0.11.0",
+   "module": "nbclient"
+  },
+  {
+   "dist": "nbconvert",
+   "version": "7.17.2",
+   "module": "nbconvert"
+  },
+  {
+   "dist": "nbformat",
+   "version": "5.11.1",
+   "module": "nbformat"
+  },
+  {
+   "dist": "nbsphinx",
+   "version": "0.9.8",
+   "module": "nbsphinx"
+  },
+  {
+   "dist": "ndindex",
+   "version": "1.8",
+   "module": "ndindex"
+  },
+  {
+   "dist": "nest-asyncio",
+   "version": "1.6.0",
+   "module": "nest_asyncio"
+  },
+  {
+   "dist": "networkx",
+   "version": "3.7",
+   "module": "networkx"
+  },
+  {
+   "dist": "nltk",
+   "version": "3.10.4",
+   "module": "nltk"
+  },
+  {
+   "dist": "notebook",
+   "version": "7.6.4",
+   "module": "notebook"
+  },
+  {
+   "dist": "notebook-shim",
+   "version": "0.2.4",
+   "module": "notebook_shim"
+  },
+  {
+   "dist": "numba",
+   "version": "0.68.1",
+   "module": "numba"
+  },
+  {
+   "dist": "numpy",
+   "version": "2.5.5",
+   "module": "numpy"
+  },
+  {
+   "dist": "numpydoc",
+   "version": "1.11.0",
+   "module": "numpydoc"
+  },
+  {
+   "dist": "nvidia-cublas",
+   "version": "13.4.1.3",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cuda-cccl",
+   "version": "13.3.5.0.6",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cuda-cupti",
+   "version": "13.2.86",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cuda-nvrtc",
+   "version": "13.2.86",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cuda-runtime",
+   "version": "13.2.86",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cudnn-cu13",
+   "version": "9.26.0.51",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cufft",
+   "version": "12.2.0.57",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cufile",
+   "version": "1.17.1.22",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cusolver",
+   "version": "12.2.0.11",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-cusparse",
+   "version": "12.7.10.12",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-nccl-cu13",
+   "version": "2.30.7",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-nvjitlink",
+   "version": "13.5.79",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-nvshmem-cu13",
+   "version": "3.7.2",
+   "module": "nvidia"
+  },
+  {
+   "dist": "nvidia-nvtx",
+   "version": "13.2.86",
+   "module": "nvidia"
+  },
+  {
+   "dist": "objgraph",
+   "version": "3.7.0",
+   "module": "objgraph"
+  },
+  {
+   "dist": "olefile",
+   "version": "0.47",
+   "module": "olefile"
+  },
+  {
+   "dist": "omegaconf",
+   "version": "2.4.0",
+   "module": "omegaconf"
+  },
+  {
+   "dist": "openai-whisper",
+   "version": "20250625",
+   "module": "whisper"
+  },
+  {
+   "dist": "opencc-python-reimplemented",
+   "version": "0.1.7",
+   "module": "opencc"
+  },
+  {
+   "dist": "opencv-python",
+   "version": "5.0.0.93",
+   "module": "cv2"
+  },
+  {
+   "dist": "openpyxl",
+   "version": "3.1.5",
+   "module": "openpyxl"
+  },
+  {
+   "dist": "opentelemetry-api",
+   "version": "1.46.1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-exporter-http-transport",
+   "version": "0.67b1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-exporter-otlp",
+   "version": "1.46.1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-exporter-otlp-common",
+   "version": "0.67b1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-exporter-otlp-proto-common",
+   "version": "1.46.1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-exporter-otlp-proto-grpc",
+   "version": "1.46.1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-exporter-otlp-proto-http",
+   "version": "1.46.1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-proto",
+   "version": "1.46.1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-sdk",
+   "version": "1.46.1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opentelemetry-semantic-conventions",
+   "version": "0.67b1",
+   "module": "opentelemetry"
+  },
+  {
+   "dist": "opt-einsum",
+   "version": "3.4.0",
+   "module": "opt_einsum"
+  },
+  {
+   "dist": "optree",
+   "version": "0.20.0",
+   "module": "optree"
+  },
+  {
+   "dist": "optuna",
+   "version": "5.0.0",
+   "module": "optuna"
+  },
+  {
+   "dist": "outcome",
+   "version": "1.3.0.post0",
+   "module": "outcome"
+  },
+  {
+   "dist": "overrides",
+   "version": "7.7.0",
+   "module": "overrides"
+  },
+  {
+   "dist": "packaging",
+   "version": "26.3",
+   "module": "packaging"
+  },
+  {
+   "dist": "pandas",
+   "version": "3.1.1",
+   "module": "pandas"
+  },
+  {
+   "dist": "pandas-datareader",
+   "version": "0.11.1",
+   "module": "pandas_datareader"
+  },
+  {
+   "dist": "pandasql",
+   "version": "0.7.3",
+   "module": "pandasql"
+  },
+  {
+   "dist": "pandocfilters",
+   "version": "1.5.1",
+   "module": "pandocfilters"
+  },
+  {
+   "dist": "parso",
+   "version": "0.8.7",
+   "module": "parso"
+  },
+  {
+   "dist": "partd",
+   "version": "1.4.2",
+   "module": "partd"
+  },
+  {
+   "dist": "path",
+   "version": "17.1.1",
+   "module": "path"
+  },
+  {
+   "dist": "pathlib2",
+   "version": "2.3.7.post1",
+   "module": "pathlib2"
+  },
+  {
+   "dist": "pathspec",
+   "version": "1.1.1",
+   "module": "pathspec"
+  },
+  {
+   "dist": "patsy",
+   "version": "1.0.3",
+   "module": "patsy"
+  },
+  {
+   "dist": "pdfminer3k",
+   "version": "1.3.4",
+   "module": "pdfminer"
+  },
+  {
+   "dist": "pefile",
+   "version": "2024.8.26",
+   "module": "ordlookup"
+  },
+  {
+   "dist": "pefile",
+   "version": "2024.8.26",
+   "module": "pefile"
+  },
+  {
+   "dist": "pefile",
+   "version": "2024.8.26",
+   "module": "peutils"
+  },
+  {
+   "dist": "pendulum",
+   "version": "3.3.0",
+   "module": "pendulum"
+  },
+  {
+   "dist": "pexpect",
+   "version": "4.9.0",
+   "module": "pexpect"
+  },
+  {
+   "dist": "phonenumbers",
+   "version": "9.0.42",
+   "module": "phonenumbers"
+  },
+  {
+   "dist": "pickleshare",
+   "version": "0.7.5",
+   "module": "pickleshare"
+  },
+  {
+   "dist": "pillow",
+   "version": "13.0.0",
+   "module": "PIL"
+  },
+  {
+   "dist": "pip",
+   "version": "26.3",
+   "module": "pip"
+  },
+  {
+   "dist": "pkginfo",
+   "version": "2.0",
+   "module": "pkginfo"
+  },
+  {
+   "dist": "pkgutil-resolve-name",
+   "version": "1.3.10",
+   "module": "pkgutil_resolve_name"
+  },
+  {
+   "dist": "pkuseg",
+   "version": "0.0.12",
+   "module": "pkuseg"
+  },
+  {
+   "dist": "platformdirs",
+   "version": "4.14.5",
+   "module": "platformdirs"
+  },
+  {
+   "dist": "plotly",
+   "version": "7.1.0",
+   "module": "plotly"
+  },
+  {
+   "dist": "pluggy",
+   "version": "1.7.0",
+   "module": "pluggy"
+  },
+  {
+   "dist": "ply",
+   "version": "3.11",
+   "module": "ply"
+  },
+  {
+   "dist": "pooch",
+   "version": "1.9.0",
+   "module": "pooch"
+  },
+  {
+   "dist": "preshed",
+   "version": "3.0.15",
+   "module": "preshed"
+  },
+  {
+   "dist": "presidio-anonymizer",
+   "version": "2.2.362",
+   "module": "presidio_anonymizer"
+  },
+  {
+   "dist": "primepy",
+   "version": "1.3",
+   "module": "primePy"
+  },
+  {
+   "dist": "prometheus-client",
+   "version": "0.26.0",
+   "module": "prometheus_client"
+  },
+  {
+   "dist": "promise",
+   "version": "2.3",
+   "module": "promise"
+  },
+  {
+   "dist": "prompt-toolkit",
+   "version": "3.0.53",
+   "module": "prompt_toolkit"
+  },
+  {
+   "dist": "propcache",
+   "version": "0.5.4",
+   "module": "propcache"
+  },
+  {
+   "dist": "protobuf",
+   "version": "7.36.2",
+   "module": "google"
+  },
+  {
+   "dist": "psutil",
+   "version": "7.2.2",
+   "module": "psutil"
+  },
+  {
+   "dist": "ptyprocess",
+   "version": "0.7.0",
+   "module": "ptyprocess"
+  },
+  {
+   "dist": "pure-eval",
+   "version": "0.2.4",
+   "module": "pure_eval"
+  },
+  {
+   "dist": "py",
+   "version": "1.11.0",
+   "module": "py"
+  },
+  {
+   "dist": "py-cpuinfo",
+   "version": "9.0.0",
+   "module": "cpuinfo"
+  },
+  {
+   "dist": "pyannote-audio",
+   "version": "4.0.7",
+   "module": "pyannote"
+  },
+  {
+   "dist": "pyannote-core",
+   "version": "6.1.0",
+   "module": "pyannote"
+  },
+  {
+   "dist": "pyannote-database",
+   "version": "6.2.0",
+   "module": "pyannote"
+  },
+  {
+   "dist": "pyannote-metrics",
+   "version": "4.2.0",
+   "module": "pyannote"
+  },
+  {
+   "dist": "pyannote-pipeline",
+   "version": "4.1.0",
+   "module": "pyannote"
+  },
+  {
+   "dist": "pyannoteai-sdk",
+   "version": "0.4.0",
+   "module": "pyannoteai"
+  },
+  {
+   "dist": "pyarrow",
+   "version": "26.0.1",
+   "module": "pyarrow"
+  },
+  {
+   "dist": "pycodestyle",
+   "version": "2.12.1",
+   "module": "pycodestyle"
+  },
+  {
+   "dist": "pycounter",
+   "version": "2.1.2",
+   "module": "pycounter"
+  },
+  {
+   "dist": "pycparser",
+   "version": "3.12",
+   "module": "pycparser"
+  },
+  {
+   "dist": "pycurl",
+   "version": "7.49.0",
+   "module": "curl"
+  },
+  {
+   "dist": "pycurl",
+   "version": "7.49.0",
+   "module": "pycurl"
+  },
+  {
+   "dist": "pydantic",
+   "version": "2.14.3",
+   "module": "pydantic"
+  },
+  {
+   "dist": "pydantic-core",
+   "version": "2.50.4",
+   "module": "pydantic_core"
+  },
+  {
+   "dist": "pydantic-extra-types",
+   "version": "2.11.1",
+   "module": "pydantic_extra_types"
+  },
+  {
+   "dist": "pydantic-settings",
+   "version": "2.16.2",
+   "module": "pydantic_settings"
+  },
+  {
+   "dist": "pydeck",
+   "version": "0.9.3",
+   "module": "pydeck"
+  },
+  {
+   "dist": "pydocstyle",
+   "version": "6.3.0",
+   "module": "pydocstyle"
+  },
+  {
+   "dist": "pydot",
+   "version": "4.0.1",
+   "module": "pydot"
+  },
+  {
+   "dist": "pydotplus",
+   "version": "2.0.2",
+   "module": "pydotplus"
+  },
+  {
+   "dist": "pyflakes",
+   "version": "3.2.0",
+   "module": "pyflakes"
+  },
+  {
+   "dist": "pygithub",
+   "version": "2.10.0",
+   "module": "github"
+  },
+  {
+   "dist": "pygments",
+   "version": "2.21.0",
+   "module": "pygments"
+  },
+  {
+   "dist": "pyhamcrest",
+   "version": "2.1.0",
+   "module": "hamcrest"
+  },
+  {
+   "dist": "pyinstaller",
+   "version": "6.22.3",
+   "module": "PyInstaller"
+  },
+  {
+   "dist": "pyjwt",
+   "version": "2.15.1",
+   "module": "jwt"
+  },
+  {
+   "dist": "pylint",
+   "version": "4.0.10",
+   "module": "pylint"
+  },
+  {
+   "dist": "pylint-venv",
+   "version": "3.0.4",
+   "module": "pylint_venv"
+  },
+  {
+   "dist": "pyls-spyder",
+   "version": "0.4.0",
+   "module": "pyls_spyder"
+  },
+  {
+   "dist": "pymssql",
+   "version": "2.4.6",
+   "module": "pymssql"
+  },
+  {
+   "dist": "pynacl",
+   "version": "1.6.2",
+   "module": "nacl"
+  },
+  {
+   "dist": "pyod",
+   "version": "3.6.7",
+   "module": "pyod"
+  },
+  {
+   "dist": "pyodbc",
+   "version": "5.4.0",
+   "module": "pyodbc"
+  },
+  {
+   "dist": "pyopenssl",
+   "version": "26.4.0",
+   "module": "OpenSSL"
+  },
+  {
+   "dist": "pyparsing",
+   "version": "3.3.3",
+   "module": "pyparsing"
+  },
+  {
+   "dist": "pypdf2",
+   "version": "3.0.1",
+   "module": "PyPDF2"
+  },
+  {
+   "dist": "pyqt5",
+   "version": "5.15.11",
+   "module": "PyQt5"
+  },
+  {
+   "dist": "pyqt5-qt5",
+   "version": "5.15.19",
+   "module": "PyQt5"
+  },
+  {
+   "dist": "pyqt5-sip",
+   "version": "12.20.0",
+   "module": "PyQt5"
+  },
+  {
+   "dist": "pyqtwebengine",
+   "version": "5.15.7",
+   "module": "PyQt5"
+  },
+  {
+   "dist": "pyqtwebengine-qt5",
+   "version": "5.15.19",
+   "module": "PyQt5"
+  },
+  {
+   "dist": "pyreadline3",
+   "version": "3.5.6",
+   "module": "readline"
+  },
+  {
+   "dist": "pysocks",
+   "version": "1.7.1",
+   "module": "socks"
+  },
+  {
+   "dist": "pysocks",
+   "version": "1.7.1",
+   "module": "sockshandler"
+  },
+  {
+   "dist": "pytest",
+   "version": "9.2.0",
+   "module": "py"
+  },
+  {
+   "dist": "pytest",
+   "version": "9.2.0",
+   "module": "pytest"
+  },
+  {
+   "dist": "python-dateutil",
+   "version": "2.9.0.post0",
+   "module": "dateutil"
+  },
+  {
+   "dist": "python-dotenv",
+   "version": "1.2.4",
+   "module": "dotenv"
+  },
+  {
+   "dist": "python-json-logger",
+   "version": "4.2.0",
+   "module": "pythonjsonlogger"
+  },
+  {
+   "dist": "python-lsp-black",
+   "version": "2.0.0",
+   "module": "pylsp_black"
+  },
+  {
+   "dist": "python-lsp-jsonrpc",
+   "version": "1.1.2",
+   "module": "pylsp_jsonrpc"
+  },
+  {
+   "dist": "python-lsp-ruff",
+   "version": "2.3.4",
+   "module": "pylsp_ruff"
+  },
+  {
+   "dist": "python-lsp-server",
+   "version": "1.15.0",
+   "module": "pylsp"
+  },
+  {
+   "dist": "python-multipart",
+   "version": "0.0.33",
+   "module": "multipart"
+  },
+  {
+   "dist": "python-multipart",
+   "version": "0.0.33",
+   "module": "python_multipart"
+  },
+  {
+   "dist": "python-slugify",
+   "version": "9.1.3",
+   "module": "slugify"
+  },
+  {
+   "dist": "pytokens",
+   "version": "0.4.1",
+   "module": "pytokens"
+  },
+  {
+   "dist": "pytoolconfig",
+   "version": "1.3.1",
+   "module": "pytoolconfig"
+  },
+  {
+   "dist": "pytorch-lightning",
+   "version": "2.6.6",
+   "module": "lightning_fabric"
+  },
+  {
+   "dist": "pytorch-lightning",
+   "version": "2.6.6",
+   "module": "pytorch_lightning"
+  },
+  {
+   "dist": "pytorch-metric-learning",
+   "version": "3.0.1",
+   "module": "pytorch_metric_learning"
+  },
+  {
+   "dist": "pytrends",
+   "version": "4.9.2",
+   "module": "pytrends"
+  },
+  {
+   "dist": "pytz",
+   "version": "2026.6",
+   "module": "pytz"
+  },
+  {
+   "dist": "pytzdata",
+   "version": "2020.1",
+   "module": "pytzdata"
+  },
+  {
+   "dist": "pyuca",
+   "version": "1.2",
+   "module": "pyuca"
+  },
+  {
+   "dist": "pywavelets",
+   "version": "1.10.0",
+   "module": "pywt"
+  },
+  {
+   "dist": "pyxdg",
+   "version": "0.28",
+   "module": "xdg"
+  },
+  {
+   "dist": "pyyaml",
+   "version": "6.0.4",
+   "module": "yaml"
+  },
+  {
+   "dist": "pyzmq",
+   "version": "27.3.0",
+   "module": "zmq"
+  },
+  {
+   "dist": "qdarkstyle",
+   "version": "3.2.3",
+   "module": "qdarkstyle"
+  },
+  {
+   "dist": "qstylizer",
+   "version": "0.2.4",
+   "module": "qstylizer"
+  },
+  {
+   "dist": "qtawesome",
+   "version": "1.4.2",
+   "module": "qtawesome"
+  },
+  {
+   "dist": "qtconsole",
+   "version": "5.7.2",
+   "module": "qtconsole"
+  },
+  {
+   "dist": "qtpy",
+   "version": "2.4.3",
+   "module": "qtpy"
+  },
+  {
+   "dist": "referencing",
+   "version": "0.37.0",
+   "module": "referencing"
+  },
+  {
+   "dist": "regex",
+   "version": "2026.9.29",
+   "module": "regex"
+  },
+  {
+   "dist": "requests",
+   "version": "2.34.2",
+   "module": "requests"
+  },
+  {
+   "dist": "requests-file",
+   "version": "3.0.1",
+   "module": "requests_file"
+  },
+  {
+   "dist": "retrying",
+   "version": "1.4.2",
+   "module": "retrying"
+  },
+  {
+   "dist": "rfc3339-validator",
+   "version": "0.1.4",
+   "module": "rfc3339_validator"
+  },
+  {
+   "dist": "rfc3986-validator",
+   "version": "0.1.1",
+   "module": "rfc3986_validator"
+  },
+  {
+   "dist": "rfc3987-syntax",
+   "version": "1.1.0",
+   "module": "rfc3987_syntax"
+  },
+  {
+   "dist": "rich",
+   "version": "15.0.0",
+   "module": "rich"
+  },
+  {
+   "dist": "rich-toolkit",
+   "version": "0.20.6",
+   "module": "rich_toolkit"
+  },
+  {
+   "dist": "roman-numerals",
+   "version": "4.1.0",
+   "module": "roman_numerals"
+  },
+  {
+   "dist": "rope",
+   "version": "1.15.2",
+   "module": "rope"
+  },
+  {
+   "dist": "rpds-py",
+   "version": "2026.9.1",
+   "module": "rpds"
+  },
+  {
+   "dist": "rtree",
+   "version": "1.4.1",
+   "module": "rtree"
+  },
+  {
+   "dist": "ruamel.yaml",
+   "version": "0.18.17",
+   "module": "ruamel"
+  },
+  {
+   "dist": "ruff",
+   "version": "0.17.6",
+   "module": "ruff"
+  },
+  {
+   "dist": "safetensors",
+   "version": "0.8.0",
+   "module": "safetensors"
+  },
+  {
+   "dist": "scikit-image",
+   "version": "0.27.0rc1",
+   "module": "skimage"
+  },
+  {
+   "dist": "scikit-learn",
+   "version": "1.9.1",
+   "module": "sklearn"
+  },
+  {
+   "dist": "scipy",
+   "version": "1.18.1",
+   "module": "scipy"
+  },
+  {
+   "dist": "scs",
+   "version": "3.3.1",
+   "module": "scs"
+  },
+  {
+   "dist": "seaborn",
+   "version": "0.13.2",
+   "module": "seaborn"
+  },
+  {
+   "dist": "secretstorage",
+   "version": "3.5.0",
+   "module": "secretstorage"
+  },
+  {
+   "dist": "selenium",
+   "version": "4.52.0",
+   "module": "selenium"
+  },
+  {
+   "dist": "semver",
+   "version": "3.1.0",
+   "module": "semver"
+  },
+  {
+   "dist": "send2trash",
+   "version": "2.1.0",
+   "module": "send2trash"
+  },
+  {
+   "dist": "sentencepiece",
+   "version": "0.2.3",
+   "module": "sentencepiece"
+  },
+  {
+   "dist": "sentry-sdk",
+   "version": "2.74.0",
+   "module": "sentry_sdk"
+  },
+  {
+   "dist": "setproctitle",
+   "version": "1.3.8",
+   "module": "setproctitle"
+  },
+  {
+   "dist": "setuptools",
+   "version": "84.2.1",
+   "module": "setuptools"
+  },
+  {
+   "dist": "setuptools-scm",
+   "version": "10.3.4",
+   "module": "setuptools_scm"
+  },
+  {
+   "dist": "shap",
+   "version": "0.54.1",
+   "module": "shap"
+  },
+  {
+   "dist": "shellingham",
+   "version": "1.5.4",
+   "module": "shellingham"
+  },
+  {
+   "dist": "shortuuid",
+   "version": "1.0.13",
+   "module": "shortuuid"
+  },
+  {
+   "dist": "six",
+   "version": "1.17.0",
+   "module": "six"
+  },
+  {
+   "dist": "sklearn-compat",
+   "version": "0.1.6",
+   "module": "sklearn_compat"
+  },
+  {
+   "dist": "slicer",
+   "version": "0.0.8",
+   "module": "slicer"
+  },
+  {
+   "dist": "smart-open",
+   "version": "9.0.2",
+   "module": "smart_open"
+  },
+  {
+   "dist": "smmap",
+   "version": "5.0.3",
+   "module": "smmap"
+  },
+  {
+   "dist": "smogn",
+   "version": "0.1.2",
+   "module": "smogn"
+  },
+  {
+   "dist": "sniffio",
+   "version": "1.3.1",
+   "module": "sniffio"
+  },
+  {
+   "dist": "snowballstemmer",
+   "version": "3.1.1",
+   "module": "snowballstemmer"
+  },
+  {
+   "dist": "snownlp",
+   "version": "0.12.3",
+   "module": "snownlp"
+  },
+  {
+   "dist": "sortedcontainers",
+   "version": "2.4.0",
+   "module": "sortedcontainers"
+  },
+  {
+   "dist": "soundfile",
+   "version": "0.14.0",
+   "module": "licensing"
+  },
+  {
+   "dist": "soundfile",
+   "version": "0.14.0",
+   "module": "soundfile"
+  },
+  {
+   "dist": "soupsieve",
+   "version": "4.0.1",
+   "module": "soupsieve"
+  },
+  {
+   "dist": "soxr",
+   "version": "1.1.0",
+   "module": "soxr"
+  },
+  {
+   "dist": "spacy",
+   "version": "3.8.18",
+   "module": "spacy"
+  },
+  {
+   "dist": "spacy-legacy",
+   "version": "3.0.12",
+   "module": "spacy_legacy"
+  },
+  {
+   "dist": "spacy-loggers",
+   "version": "1.0.5",
+   "module": "spacy_loggers"
+  },
+  {
+   "dist": "spacy-pkuseg",
+   "version": "1.0.2",
+   "module": "spacy_pkuseg"
+  },
+  {
+   "dist": "speechbrain",
+   "version": "1.1.2",
+   "module": "speechbrain"
+  },
+  {
+   "dist": "sphinx",
+   "version": "9.2.0",
+   "module": "sphinx"
+  },
+  {
+   "dist": "sphinxcontrib-applehelp",
+   "version": "2.0.0",
+   "module": "sphinxcontrib"
+  },
+  {
+   "dist": "sphinxcontrib-devhelp",
+   "version": "2.0.0",
+   "module": "sphinxcontrib"
+  },
+  {
+   "dist": "sphinxcontrib-htmlhelp",
+   "version": "2.1.0",
+   "module": "sphinxcontrib"
+  },
+  {
+   "dist": "sphinxcontrib-jsmath",
+   "version": "2.0.0",
+   "module": "sphinxcontrib"
+  },
+  {
+   "dist": "sphinxcontrib-qthelp",
+   "version": "2.0.0",
+   "module": "sphinxcontrib"
+  },
+  {
+   "dist": "sphinxcontrib-serializinghtml",
+   "version": "2.0.0",
+   "module": "sphinxcontrib"
+  },
+  {
+   "dist": "sphinxcontrib-websupport",
+   "version": "2.0.0",
+   "module": "sphinxcontrib"
+  },
+  {
+   "dist": "spyder",
+   "version": "6.1.8",
+   "module": "spyder"
+  },
+  {
+   "dist": "spyder-kernels",
+   "version": "3.1.7",
+   "module": "spyder_kernels"
+  },
+  {
+   "dist": "sqlalchemy",
+   "version": "2.1.8",
+   "module": "sqlalchemy"
+  },
+  {
+   "dist": "sqlparse",
+   "version": "0.6.1",
+   "module": "sqlparse"
+  },
+  {
+   "dist": "srsly",
+   "version": "2.5.6",
+   "module": "srsly"
+  },
+  {
+   "dist": "stack-data",
+   "version": "0.6.3",
+   "module": "stack_data"
+  },
+  {
+   "dist": "standard-aifc",
+   "version": "3.13.0",
+   "module": "aifc"
+  },
+  {
+   "dist": "standard-chunk",
+   "version": "3.13.0",
+   "module": "chunk"
+  },
+  {
+   "dist": "standard-sunau",
+   "version": "3.13.0",
+   "module": "sunau"
+  },
+  {
+   "dist": "starlette",
+   "version": "1.10.0",
+   "module": "starlette"
+  },
+  {
+   "dist": "statistics",
+   "version": "1.0.3.5",
+   "module": "statistics"
+  },
+  {
+   "dist": "statsmodels",
+   "version": "0.15.0",
+   "module": "statsmodels"
+  },
+  {
+   "dist": "streamlit",
+   "version": "1.67.0",
+   "module": "streamlit"
+  },
+  {
+   "dist": "subprocess32",
+   "version": "3.5.4",
+   "module": "subprocess32"
+  },
+  {
+   "dist": "superqt",
+   "version": "0.9.1",
+   "module": "superqt"
+  },
+  {
+   "dist": "sympy",
+   "version": "1.14.0",
+   "module": "isympy"
+  },
+  {
+   "dist": "sympy",
+   "version": "1.14.0",
+   "module": "sympy"
+  },
+  {
+   "dist": "tabulate",
+   "version": "0.10.0",
+   "module": "tabulate"
+  },
+  {
+   "dist": "tblib",
+   "version": "3.2.2",
+   "module": "tblib"
+  },
+  {
+   "dist": "tenacity",
+   "version": "9.2.1",
+   "module": "tenacity"
+  },
+  {
+   "dist": "tensorboard",
+   "version": "2.21.0",
+   "module": "tensorboard"
+  },
+  {
+   "dist": "tensorboard-data-server",
+   "version": "0.7.2",
+   "module": "tensorboard_data_server"
+  },
+  {
+   "dist": "tensorboardx",
+   "version": "2.6.5",
+   "module": "tensorboardX"
+  },
+  {
+   "dist": "termcolor",
+   "version": "3.3.0",
+   "module": "termcolor"
+  },
+  {
+   "dist": "terminado",
+   "version": "0.18.1",
+   "module": "terminado"
+  },
+  {
+   "dist": "testpath",
+   "version": "0.6.0",
+   "module": "testpath"
+  },
+  {
+   "dist": "text-unidecode",
+   "version": "1.3",
+   "module": "text_unidecode"
+  },
+  {
+   "dist": "textdistance",
+   "version": "4.6.3",
+   "module": "textdistance"
+  },
+  {
+   "dist": "thinc",
+   "version": "8.3.14",
+   "module": "thinc"
+  },
+  {
+   "dist": "threadpoolctl",
+   "version": "3.8.0",
+   "module": "threadpoolctl"
+  },
+  {
+   "dist": "three-merge",
+   "version": "0.1.1",
+   "module": "three_merge"
+  },
+  {
+   "dist": "thulac",
+   "version": "0.2.2",
+   "module": "thulac"
+  },
+  {
+   "dist": "tifffile",
+   "version": "2026.10.15",
+   "module": "tifffile"
+  },
+  {
+   "dist": "tiktoken",
+   "version": "0.14.0",
+   "module": "tiktoken"
+  },
+  {
+   "dist": "tiktoken",
+   "version": "0.14.0",
+   "module": "tiktoken_ext"
+  },
+  {
+   "dist": "timm",
+   "version": "1.0.31",
+   "module": "timm"
+  },
+  {
+   "dist": "tinycss2",
+   "version": "1.5.1",
+   "module": "tinycss2"
+  },
+  {
+   "dist": "tldextract",
+   "version": "5.4.0",
+   "module": "tldextract"
+  },
+  {
+   "dist": "tokenizers",
+   "version": "0.23.3",
+   "module": "tokenizers"
+  },
+  {
+   "dist": "toml",
+   "version": "0.10.2",
+   "module": "toml"
+  },
+  {
+   "dist": "tomli",
+   "version": "2.5.0",
+   "module": "tomli"
+  },
+  {
+   "dist": "tomlkit",
+   "version": "0.15.2",
+   "module": "tomlkit"
+  },
+  {
+   "dist": "toolz",
+   "version": "1.2.0",
+   "module": "tlz"
+  },
+  {
+   "dist": "toolz",
+   "version": "1.2.0",
+   "module": "toolz"
+  },
+  {
+   "dist": "torch",
+   "version": "2.15.0",
+   "module": "functorch"
+  },
+  {
+   "dist": "torch",
+   "version": "2.15.0",
+   "module": "torch"
+  },
+  {
+   "dist": "torch",
+   "version": "2.15.0",
+   "module": "torchgen"
+  },
+  {
+   "dist": "torch-audiomentations",
+   "version": "0.12.0",
+   "module": "torch_audiomentations"
+  },
+  {
+   "dist": "torch-pitch-shift",
+   "version": "1.2.5",
+   "module": "torch_pitch_shift"
+  },
+  {
+   "dist": "torchaudio",
+   "version": "2.11.1",
+   "module": "torchaudio"
+  },
+  {
+   "dist": "torchcodec",
+   "version": "1.0.0",
+   "module": "torchcodec"
+  },
+  {
+   "dist": "torchmetrics",
+   "version": "1.9.0",
+   "module": "torchmetrics"
+  },
+  {
+   "dist": "torchvision",
+   "version": "0.29.2",
+   "module": "torchvision"
+  },
+  {
+   "dist": "tornado",
+   "version": "6.6",
+   "module": "tornado"
+  },
+  {
+   "dist": "tqdm",
+   "version": "4.70.1",
+   "module": "tqdm"
+  },
+  {
+   "dist": "traitlets",
+   "version": "5.16.1",
+   "module": "traitlets"
+  },
+  {
+   "dist": "transformers",
+   "version": "5.22.1",
+   "module": "transformers"
+  },
+  {
+   "dist": "trio",
+   "version": "0.35.0",
+   "module": "trio"
+  },
+  {
+   "dist": "trio-websocket",
+   "version": "0.12.2",
+   "module": "trio_websocket"
+  },
+  {
+   "dist": "triton",
+   "version": "3.9.0",
+   "module": "triton"
+  },
+  {
+   "dist": "truststore",
+   "version": "0.10.5",
+   "module": "truststore"
+  },
+  {
+   "dist": "tslearn",
+   "version": "0.10.0",
+   "module": "tslearn"
+  },
+  {
+   "dist": "typer",
+   "version": "0.27.3",
+   "module": "typer"
+  },
+  {
+   "dist": "typing-extensions",
+   "version": "4.16.0",
+   "module": "typing_extensions"
+  },
+  {
+   "dist": "typing-inspection",
+   "version": "0.4.5",
+   "module": "typing_inspection"
+  },
+  {
+   "dist": "typing-utils",
+   "version": "0.1.0",
+   "module": "typing_utils"
+  },
+  {
+   "dist": "tzdata",
+   "version": "2026.6",
+   "module": "tzdata"
+  },
+  {
+   "dist": "ujson",
+   "version": "6.1.0",
+   "module": "ujson"
+  },
+  {
+   "dist": "unicodecsv",
+   "version": "0.14.1",
+   "module": "unicodecsv"
+  },
+  {
+   "dist": "uri-template",
+   "version": "1.3.0",
+   "module": "uri_template"
+  },
+  {
+   "dist": "urllib3",
+   "version": "2.8.0",
+   "module": "urllib3"
+  },
+  {
+   "dist": "uvicorn",
+   "version": "0.54.0",
+   "module": "uvicorn"
+  },
+  {
+   "dist": "uvloop",
+   "version": "0.23.0",
+   "module": "uvloop"
+  },
+  {
+   "dist": "vcs-versioning",
+   "version": "2.6.0",
+   "module": "vcs_versioning"
+  },
+  {
+   "dist": "wandb",
+   "version": "0.31.0",
+   "module": "wandb"
+  },
+  {
+   "dist": "wasabi",
+   "version": "1.1.3",
+   "module": "wasabi"
+  },
+  {
+   "dist": "watchdog",
+   "version": "7.1.0",
+   "module": "watchdog"
+  },
+  {
+   "dist": "watchfiles",
+   "version": "1.3.0",
+   "module": "watchfiles"
+  },
+  {
+   "dist": "wcwidth",
+   "version": "0.9.4",
+   "module": "wcwidth"
+  },
+  {
+   "dist": "weasel",
+   "version": "1.0.1",
+   "module": "weasel"
+  },
+  {
+   "dist": "webcolors",
+   "version": "25.10.0",
+   "module": "webcolors"
+  },
+  {
+   "dist": "webencodings",
+   "version": "0.6.1",
+   "module": "webencodings"
+  },
+  {
+   "dist": "websocket-client",
+   "version": "1.9.2",
+   "module": "websocket"
+  },
+  {
+   "dist": "websockets",
+   "version": "17.4",
+   "module": "websockets"
+  },
+  {
+   "dist": "werkzeug",
+   "version": "3.1.9",
+   "module": "werkzeug"
+  },
+  {
+   "dist": "whatthepatch",
+   "version": "1.0.7",
+   "module": "whatthepatch"
+  },
+  {
+   "dist": "wheel",
+   "version": "0.48.0",
+   "module": "wheel"
+  },
+  {
+   "dist": "widgetsnbextension",
+   "version": "4.0.16",
+   "module": "widgetsnbextension"
+  },
+  {
+   "dist": "wrapt",
+   "version": "2.5.2",
+   "module": "wrapt"
+  },
+  {
+   "dist": "wsproto",
+   "version": "1.3.2",
+   "module": "wsproto"
+  },
+  {
+   "dist": "wurlitzer",
+   "version": "3.1.1",
+   "module": "wurlitzer"
+  },
+  {
+   "dist": "xgboost",
+   "version": "3.4.1",
+   "module": "xgboost"
+  },
+  {
+   "dist": "xlrd",
+   "version": "2.0.2",
+   "module": "xlrd"
+  },
+  {
+   "dist": "xlsxwriter",
+   "version": "3.3.1",
+   "module": "xlsxwriter"
+  },
+  {
+   "dist": "xlwt",
+   "version": "1.3.0",
+   "module": "xlwt"
+  },
+  {
+   "dist": "xxhash",
+   "version": "4.1.0",
+   "module": "xxhash"
+  },
+  {
+   "dist": "xyzservices",
+   "version": "2026.9.1",
+   "module": "xyzservices"
+  },
+  {
+   "dist": "yapf",
+   "version": "0.43.0",
+   "module": "yapf"
+  },
+  {
+   "dist": "yapf",
+   "version": "0.43.0",
+   "module": "yapf_third_party"
+  },
+  {
+   "dist": "yapf",
+   "version": "0.43.0",
+   "module": "yapftests"
+  },
+  {
+   "dist": "yarl",
+   "version": "1.25.1",
+   "module": "yarl"
+  },
+  {
+   "dist": "zict",
+   "version": "3.0.0",
+   "module": "zict"
+  },
+  {
+   "dist": "zipp",
+   "version": "4.1.2",
+   "module": "zipp"
+  },
+  {
+   "dist": "zstandard",
+   "version": "0.26.0",
+   "module": "zstandard"
+  }
+ ],
+ "failed": [
+  {
+   "dist": "pyreadline3",
+   "version": "3.5.6",
+   "module": "pyreadline3",
+   "returncode": 1,
+   "error": "ImportError: Could not find a console implementation for local python version",
+   "stderr_tail": "    )\n  File \"/usr/local/lib/python3.15/site-packages/pyreadline3/console/__init__.py\", line 14, in <module>\n    raise ImportError(\n        \"Could not find a console implementation for local \" \"python version\"\n    ) from x\nImportError: Could not find a console implementation for local python version"
+  }
+ ],
+ "no_module": [
+  {
+   "dist": "argon2-cffi-bindings",
+   "version": "26.1.0"
+  },
+  {
+   "dist": "cuda-toolkit",
+   "version": "13.2.2"
+  },
+  {
+   "dist": "imblearn",
+   "version": "0.0"
+  },
+  {
+   "dist": "intel-cmplr-lib-ur",
+   "version": "2026.2.0"
+  },
+  {
+   "dist": "intel-openmp",
+   "version": "2026.2.0"
+  },
+  {
+   "dist": "jupyter",
+   "version": "1.1.1"
+  },
+  {
+   "dist": "metrics",
+   "version": "0.0.2"
+  },
+  {
+   "dist": "mkl",
+   "version": "2026.2.0"
+  },
+  {
+   "dist": "nvidia-cusparselt-cu13",
+   "version": "0.8.1"
+  },
+  {
+   "dist": "path.py",
+   "version": "12.5.0"
+  },
+  {
+   "dist": "pyinstaller-hooks-contrib",
+   "version": "2026.9"
+  },
+  {
+   "dist": "tbb",
+   "version": "2023.2.0"
+  },
+  {
+   "dist": "tcmlib",
+   "version": "1.6.0"
+  },
+  {
+   "dist": "types-python-dateutil",
+   "version": "2.9.0.20261104"
+  },
+  {
+   "dist": "umf",
+   "version": "1.2.0"
+  }
+ ]
+}

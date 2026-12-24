@@ -1,0 +1,10 @@
+{
+ "name": "kgi-base",
+ "description": "KGI 離線 bundle 的原始套件清單",
+ "created": "2026-12-16 02:58:05",
+ "source": "/path/to/workspace/pypi_est/pypi_list",
+ "source_sha256": "fa7ba47b46f76f5d11529dfed107da13bd90a33edea978843e851fa58b2242b0",
+ "packages": 543,
+ "excludes": 0,
+ "sha256": "4007935dc825bb12995b3e78838fc9aba7dfd1f56afa8e1c814f66a1576223b6"
+}

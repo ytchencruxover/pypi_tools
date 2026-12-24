@@ -1,0 +1,121 @@
+{
+ "python_version": "3.15",
+ "platform": "x86_64-manylinux_2_28",
+ "resolver": "uv pip compile 0.13.13（--no-build，--prerelease if-necessary-or-explicit）",
+ "total_packages": 557,
+ "policy": "以 py313 的「最新三個版本」窗口為基底，只調整 cp315 必要的部分；torch 系列釘死成與 3.13/3.14 相同版本（使用者要求對齊）。",
+ "pytorch_alignment": {
+  "aligned": {
+   "torch": "2.15.0",
+   "torchvision": "0.29.2",
+   "torchaudio": "2.11.1",
+   "triton": "3.9.0",
+   "torchmetrics": "1.9.0",
+   "pytorch-lightning": "2.6.6",
+   "lightning": "2.6.6"
+  },
+  "not_aligned": {
+   "torchcodec": "3.13/3.14 為 0.17.0；該版本無任何 3.15 可用 wheel，整個套件僅 1.0.0 有，故使用 1.0.0"
+  }
+ },
+ "window_adjustments": {
+  "numpy": "2.4.4~2.4.6 → <=2.5.5（cp315 自 2.5.2 起才有）",
+  "bottleneck": "1.4.2~1.6.0 → <=1.6.1",
+  "pyyaml": "6.0.2~6.0.3 → <=6.0.4",
+  "zstandard": "0.23.0~0.25.0 → <=0.26.0",
+  "scikit-image": "0.25.1~0.26.0 → <=0.27.0rc1（唯一有 cp315 的是 rc，列為 pre-release 例外）",
+  "ndindex": "1.9.2~1.10.1 → <=1.8（下移，同 major；窗口內無 cp315）",
+  "presidio-anonymizer": "→ <=2.2.363（2.2.364 起 Requires-Python 為 <3.15）"
+ },
+ "hard_blocked": {
+  "tensorflow": "無任何 cp315 wheel",
+  "h5py": "656 個 wheel 無 cp315",
+  "numexpr": "1142 個 wheel 無 cp315",
+  "onnxruntime": "無 cp315",
+  "catboost": "最高僅 cp311",
+  "mkl-fft": "無 cp315",
+  "mkl-random": "無 cp315",
+  "osqp": "無 cp315",
+  "qdldl": "無 cp315",
+  "ruamel-yaml-clib": "536 個 wheel 無 cp315（ruamel-yaml 本體不需它）",
+  "wordcloud": "無 cp315",
+  "cvxpy": "窗口 1.9.1~1.9.3 無 cp315；唯一可用是 2016 年的 0.4.10",
+  "gensim": "窗口無 cp315；唯一可用是 2014 年的 0.10.1",
+  "orjson": "有 cp315 但僅 manylinux_2_39，需 glibc 2.39（目標主機 Ubuntu 22.04 為 2.35）",
+  "presidio-analyzer": "Requires-Python 自 2.2.360 起排除 3.15；僅 2.2.359 可用但遠在窗口外"
+ },
+ "blocked_by_dependency": {
+  "keras": "h5py —— keras 3.x 無條件依賴 h5py（存模型），與 tensorflow 無關",
+  "keras-applications": "h5py",
+  "tables": "numexpr",
+  "blosc2": "numexpr",
+  "faster-whisper": "onnxruntime",
+  "highspy": "cvxpy",
+  "sparsediffpy": "cvxpy",
+  "cuda-bindings": "3.15 的 torch 不再拉入",
+  "cuda-pathfinder": "同上",
+  "smote-variants": "tensorflow（無條件依賴；3.15 無 cp315）"
+ },
+ "sdist_only_not_resolved": {
+  "packages": [
+   "apyori",
+   "docopt",
+   "fake-agent",
+   "fastcache",
+   "hanziconv",
+   "jieba",
+   "liac-arff",
+   "lime",
+   "minisom",
+   "openai-whisper",
+   "pandasql",
+   "promise",
+   "pycosat",
+   "pydotplus",
+   "snownlp",
+   "statistics",
+   "subprocess32",
+   "unicodecsv"
+  ],
+  "note": "這些套件完全沒有 wheel（上游僅發 sdist），--no-build 下必被排除，但目標機器有 gcc 即可建置，與 3.13/3.14 的處理一致。smote-variants 亦因依賴 minisom 而未納入，實際上目標機可用。"
+ },
+ "resolver_caveat": "uv 0.13.13 的 --python-version 只影響 wheel tag 選擇，不依 requires-python 過濾。本 lock 已另以 work/check_requires_python.py 掃過全清單，違規 0 筆。",
+ "verification": {
+  "date": "2026-12-08",
+  "python": "3.15.2",
+  "method": "--index-url file:///simple，容器內離線安裝",
+  "system_libs": "dpkg -i system-deps/debs-debian13/*.deb → rc=0",
+  "gcc_available": "no（證明 16 個 sdist 套件不需 C 編譯器）",
+  "pip_install": "rc=0，557/557",
+  "pip_list_vs_lock": "正規化後零差異",
+  "pip_check": "No broken requirements found",
+  "site_packages": "9.8 GB",
+  "import": "572 個模組 → 571 成功、1 失敗（pyreadline3，Windows 專用屬正常）、15 無頂層模組"
+ },
+ "generated": "2026-12-08",
+ "sdist_only_added_back": {
+  "packages": [
+   "apyori",
+   "docopt",
+   "fake-agent",
+   "hanziconv",
+   "jieba",
+   "liac-arff",
+   "lime",
+   "minisom",
+   "openai-whisper",
+   "pandasql",
+   "promise",
+   "pydotplus",
+   "snownlp",
+   "statistics",
+   "subprocess32",
+   "unicodecsv"
+  ],
+  "note": "這 16 個套件上游只發 sdist，uv --no-build 解不出來，一度被誤排除。實測在 Python 3.15.2 全部建置成功（且容器內無 gcc —— 它們是純 Python sdist，pip 用 setuptools 即可建），相依在本 lock 內全部滿足，故補回。"
+ },
+ "removed_from_input": {
+  "chest": "collections.MutableMapping 在 Python 3.10 已移除；上游 2015 停更。已從 constraints_*/requirements_* 移除，重解不會再出現",
+  "tensorflow-estimator": "TensorFlow 2.16 起移除 estimator，import 必定失敗。已從 constraints_*/requirements_* 移除，重解不會再出現"
+ }
+}

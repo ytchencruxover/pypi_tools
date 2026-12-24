@@ -1,0 +1,25 @@
+# 工具相依（uv 與 packaging，約 40 MB）—— 用 bootstrap.sh 安裝
+.tools/
+
+# 執行期產物
+__pycache__/
+*.pyc
+.solve_*
+verify_out/
+/lock_*.txt
+/solve_*_decisions.json
+/download_*.txt
+/refcount_*.json
+/lockdiff_*.json
+*.pre-removal
+*.bak
+
+# 索引與安裝產物（大檔，不進 repo）
+simple/
+pypi_modules/
+*.whl
+*.tar.gz
+*.zip
+
+# 使用者自建的套件組（examples/ 下的範例除外）
+/sets/
