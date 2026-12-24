@@ -220,6 +220,8 @@ class Constraints:
         for n, v in sorted(self.c.items()):
             if v[0] == "==":
                 out.append(f"{n}=={v[1]}")
+            elif v[0] == ">=":            # 硬排除：僅下限，且下限高到無解
+                out.append(f"{n}>={v[1]}")
             elif v[1]:
                 out.append(f"{n}>={v[0]},<={v[1]}")
             else:
@@ -256,12 +258,16 @@ def solve(ver, platform, max_round, glibc_max, set_name=None, cons_file=None,
         for k, v in inc.items():
             if v:
                 cons.c[k] = ("==", v)
-        # 套件組的排除：從需求移除，並從窗口拿掉（避免又被相依拉回）
+        # 套件組的排除（`-pkg`）要是**硬**排除。
+        # 只從頂層需求移除不夠 —— resolver 仍會把它當遞移相依拉進來
+        # （實測 subtract --hard 移除 numpy 後，matplotlib/pandas 還是把它拉回 lock）。
+        # 做法：寫成不可能滿足的約束。該套件若真的被需要，解析就會失敗並指出是誰要它，
+        # 這正是 --hard 想要的語意。
         for k in sorted(exc):
             if k in reqs:
                 reqs.remove(k)
-                decisions["excluded_by_set"].append(k)
-            cons.c.pop(k, None)
+            cons.c[k] = (">=", "99999")       # 無此版本 → 被需要時必定失敗
+            decisions["excluded_by_set"].append(k)
         if exclude:
             for k in sorted(exclude):
                 if k in reqs:

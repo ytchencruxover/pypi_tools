@@ -21,6 +21,88 @@ tools/verify.py 315 --index <索引> --lock lock_myset_315.txt   # 6. 離線安�
 
 ---
 
+## 需要的檔案
+
+### 必要：套件清單（你要提供的唯一輸入）
+
+一張列出「要裝哪些套件」的清單。三種格式都吃：
+
+```
+# A. tab 分隔（可帶版本，標頭會自動跳過）
+Package                       	Version
+numpy	2.4.6
+pandas	3.1.1
+
+# B. 一行一個套件名
+numpy
+pandas
+
+# C. lock 格式（加 --keep-pins 保留版本）
+numpy==2.4.6
+pandas==3.1.1
+```
+
+```bash
+tools/pkgset.py init myset --from <清單檔> --desc "說明"
+```
+
+產出 `sets/myset/packages.txt`（意圖）與 `meta.json`（來源、sha256）。
+
+### 選用：版本窗口約束
+
+```
+# constraints_<ver>.txt —— 每行一個套件的允許區間
+numpy>=2.4.4,<=2.5.5
+sympy==1.14.0            # 精確釘版也可以
+```
+
+**沒有也能跑** —— `solve.py` 會對缺窗口的套件向 PyPI 取最新三版。
+有既有窗口時用 `--constraints <檔>` 指定。
+
+`examples/py315/constraints_315.txt` 是可直接參考的實例。
+
+### 選用：系統 library 的 .deb
+
+有 8 個套件 `import` 時會 dlopen 系統 `.so`，**pip 裝得起來但 import 失敗**
+（`lightgbm` → `libgomp`、`pyodbc` → `libodbc`、`opencv`/`qtpy` → `libGL`+`libglib`、
+`gitpython` → `git`）。
+
+```bash
+tools/fetch.sh python:3.13-slim ./debs      # 在有網路的機器抓（約 80 個 .deb / 72 MB）
+export PYPI_BUNDLE_DEBS=$PWD/debs           # verify.py 會自動 dpkg -i
+```
+
+不提供的話 `verify.py` 會警告，且那 8 個套件的 import 測試會失敗。
+
+### 產出的檔案
+
+| 檔案 | 由誰產生 | 內容 |
+|---|---|---|
+| `sets/<名稱>/packages.txt` | `pkgset.py init` | 套件組的意圖 |
+| `sets/<名稱>/meta.json` | 同上 | 名稱、來源、內容 sha256 |
+| `lock_<名稱>_<ver>.txt` | `solve.py` | 解析結果（`pkg==version` 一行一筆） |
+| `solve_<名稱>_<ver>_decisions.json` | 同上 | **每次放寬／下壓／移除的理由** |
+| `download_<ver>.txt` | `gen_download_txt.py` | 下載清單（`目標,URL,MD5`） |
+| `verify_<ver>.json` | `verify.py` | 安裝結果與 import 明細 |
+| `lockdiff_*.json` | `lockdiff.py` | 兩份 lock 的差異 |
+| `refcount_*.json` | `refcount.py` | 索引引用計數與孤兒清單 |
+
+`decisions.json` **要留存** —— 它是日後回答「為什麼這個套件不在清單裡」的唯一依據。
+
+### 環境變數
+
+| 變數 | 用途 | 預設 |
+|---|---|---|
+| `PYPI_BUNDLE_ROOT` | 專案根（`sets/`、`lock_*.txt` 的位置） | 自動偵測 |
+| `PYPI_BUNDLE_DEBS` | 系統 library 的 `.deb` 目錄 | `<根>/system-deps/debs-debian13` |
+| `PYPI_INDEX` | 索引目錄（部分支援工具用） | `simple` |
+| `PYPI_LOCK` | lock 檔（部分支援工具用） | `requirements.lock.txt` |
+| `AZURE_STORAGE_ACCOUNT`<br>`AZURE_STORAGE_CONTAINER`<br>`AZURE_SAS_FILE` | Blob 串流上傳／下載 | 無，未設會報錯 |
+
+SAS 是帶簽章的憑證 —— 放在檔案裡，並確保該檔**不進版控**。
+
+---
+
 ## 目錄
 
 ```
@@ -63,6 +145,80 @@ deprecated/           已淘汰的腳本與淘汰原因（不要使用）
 | `make_constraints.py` / `static_solve.py` / `minimize_exceptions.py` | 版本窗口計算 |
 | `fetch.sh` / `check.sh` / `install.sh` | 系統 library 的 `.deb`（離線補齊） |
 | `stream_upload_blob.py` / `stream_load_blob.py` | Azure Blob 串流上傳／下載（不落地） |
+
+---
+
+## 集合操作與版本調整
+
+```bash
+tools/pkgset.py union A B --out C [--prefer newer] [--allow-clash]
+tools/pkgset.py subtract A B --out C [--hard]
+tools/pkgset.py intersect A B --out C
+tools/pkgset.py pin A numpy==2.5.5 --out B      # 升版／降版（同一指令）
+tools/pkgset.py unpin A numpy --out B
+```
+
+**任何集合操作後都要重解** —— 不能直接合併兩份 lock。
+解析是全域的，整個閉包裡每個套件只能有一個版本。
+
+### 聯集：釘版衝突不會默默處理
+
+沒給 `--prefer` 就中止：
+
+```
+⚠ 釘版衝突 1 筆（策略 --prefer None）：
+  pandas  3.1.1 vs 3.0.6 → 3.1.1
+釘版衝突未處理。加 --prefer newer|first|last 指定策略
+```
+
+「一組排除、另一組要求」也會擋下，要 `--allow-clash` 確認（排除勝出）。
+
+### 差集：兩種語意不同，不要混用
+
+實測（`viz` = numpy/pandas/scipy/matplotlib/seaborn/plotly，`ml` = torch/torchvision/transformers/numpy）：
+
+```bash
+tools/pkgset.py subtract viz ml --out viz-only          # 預設
+tools/pkgset.py subtract viz ml --out viz-hard --hard   # 硬排除
+```
+
+| 模式 | 解析後 | 說明 |
+|---|---|---|
+| 預設 | **16 筆**，`numpy` **仍在** | 只移除頂層需求。`matplotlib`/`pandas`/`scipy` 需要 numpy，所以它以**遞移相依**留下 —— 這是正確的 |
+| `--hard` | **3 筆**，只剩 `plotly` `narwhals` `packaging` | 寫成不可滿足的約束。需要 numpy 的套件全部連帶移除 |
+
+`--hard` 的錯誤訊息會指出是誰需要被排除的套件：
+
+```
+Because only numpy<=2.6.0rc1 is available and pandas>=3.0.6,<=3.1.1
+depends on numpy>=99999, we can conclude that pandas cannot be used
+```
+
+**先用預設模式**。只有在「這個套件絕對不能出現」時才用 `--hard`，
+並準備好接受連帶移除。
+
+### 升版／降版
+
+兩者是同一個操作，差別只在版本號大小。
+
+```bash
+tools/pkgset.py pin base numpy==2.5.5 pandas==3.1.2 --out v2
+tools/solve.py 315 --set v2 --fix
+tools/lockdiff.py lock_base_315.txt lock_v2_315.txt --index <索引> --explain
+```
+
+`lockdiff` 的輸出就是「只要更新的套件組」，含「索引缺哪些檔」。
+
+**升版前一定要先看 lockdiff 的代價。** 實測把 `scikit-learn` 從 1.9.1 升到 1.10.0：
+
+```
+sklearn-compat==0.1.6 depends on scikit-learn>=1.2,<1.10
+→ 連帶失去 12 個：causal-learn dowhy imbalanced-learn imblearn librosa
+   metric-learn mlxtend pyod shap sklearn-compat tslearn …
+```
+
+那 12 個**本身不限制上限**，是 `sklearn-compat` 一個套件擋住整串。
+同一次測試的保守版（只升 `pandas` + `transformers`）零損失。
 
 ---
 
