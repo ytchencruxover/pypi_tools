@@ -21,6 +21,32 @@ tools/verify.py 315 --index <索引> --lock lock_myset_315.txt   # 6. 離線安�
 
 ---
 
+## 當作 agent 的 skill 用
+
+`skills/` 下有兩個可直接給 AI agent 用的 skill：
+
+| Skill | 用途 |
+|---|---|
+| `pypi-bundle` | 從套件清單建立離線索引（8 步，標明可選） |
+| `pypi-bundle-change` | 升降版、聯集／差集、lockdiff、索引 GC |
+
+安裝（Claude Code）：
+
+```bash
+cp -r skills/pypi-bundle skills/pypi-bundle-change ~/.claude/skills/
+```
+
+專案層級則放到專案的 `.claude/skills/`。
+
+兩個分開是因為單一 skill 載入 400 行會佔掉不少 context，
+而多數時候只需要其中一段。描述裡互相指向，agent 會挑對的那個。
+
+每一步都有**明確的驗收條件**（「兩個數字都要是 0」而不是「跑完就好」），
+以及**已知可接受的失敗**（`pyreadline3`、3.14 的 `keras`），
+避免把正常現象當成錯誤。
+
+---
+
 ## 哪些步驟是必要的
 
 完整流程有 8 步，但**最小可行路徑只有 5 步**：
@@ -156,6 +182,7 @@ docs/
   RUNBOOK.md          依執行順序的步驟書（含驗收條件與常見失敗）
   FLOW.md             各階段的輸入／輸出／工具對照
   ARCHITECTURE.md     索引結構、nginx 設定、下載器的修補紀錄
+skills/               可給 AI agent 用的 skill（pypi-bundle / pypi-bundle-change）
 examples/             一個完整版本（Python 3.15）的產物範例
 deprecated/           已淘汰的腳本與淘汰原因（不要使用）
 ```
